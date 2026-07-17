@@ -6,6 +6,7 @@ The project includes data preprocessing, training multiple regression models, lo
 
 ## Project Structure
 
+```text
 MLflow_Practice/
 │
 ├── data/
@@ -25,6 +26,7 @@ MLflow_Practice/
 ├── requirements.txt
 ├── Dockerfile
 └── README.md
+```
 
 ## Run with Docker
 
